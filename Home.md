@@ -19,7 +19,7 @@ snapblox is a minecraft server running the latest snapshots from mojang
 - we are trying to keep this pure: no creative, no item spawning (though we reserve the right to experiment with snapshot features that can't be obtained legit)
 - be aware that snapshot servers can be unstable, crash or have lag issues
 - the map may be reset at any time: e.g. to check out a cool new feature, fix a major issue, or just to make a fresh start
-- the server may be shut down without notice: think of this as a playground/sandbox and don't get too attached to your builds & inventory
+- the server may be shut down without notice: think of this as a playground/sandbox and don't get too attached to your builds & inventory. but we hope it hangs around for a little while.
 
 ## rules:
 - PvP is OK
@@ -34,4 +34,4 @@ any rulebreaking may result in a ban at the sole discretion of the owner/ops.
 - VPS hosted in Strasbourg, FR: 2 CPU, 8G RAM, 40G SSD
 
 ## contact info:
-- tba
+- PM me on reddit - https://www.reddit.com/user/zx48 (note: NOT zx48k!)
