@@ -2,7 +2,11 @@
 
 snapblox is a minecraft server running the latest snapshots from mojang
 
-game options/style = survival / PvP + max difficulty + monster damage
+## game/server style
+- survival
+- PvP
+- max difficulty
+- monsters + damage
 
 ## server / connection info:
 - you can connect at snapblox.tk (make sure your launcher is configured to use the latest snapshot)
