@@ -3,14 +3,15 @@
 snapblox is a minecraft server running the latest snapshots from mojang
 
 ## server info:
-- running vanilla minecraft snapshot server v.15w36d (last updated 8 Sep 2015)
-- will get updated as and when a new snapshot comes out (but maybe not immediately)
+- you can connect at snapblox.tk (make sure your launcher is configured to use the latest snapshot)
+- we are currently running vanilla minecraft - v.15w36d (server last updated 8 Sep 2015)
+- server version will get updated as and when a new snapshot comes out (but maybe not immediately)
 
 ## hosting info:
 - VPS hosted in Strasbourg, FR: 2 CPU, 8G RAM, 40G SSD
 
 ## important info:
-- no whitelist is applied and no plugins are available to prevent griefing/stealing so please bear this in mind - we are in the wild west here people
+- no whitelist is applied and no plugins are available to prevent griefing/stealing so please bear this in mind - we are in the wild west here people - see rules below.
 - snapshot servers can be unstable, crash or have lag issues
 - the map may be reset at any time: e.g. to check out a cool new feature, fix a major issue, or just to make a fresh start
 - the server may be shut down without notice: think of this as a playground/sandbox and don't get too attached to your builds & inventory
