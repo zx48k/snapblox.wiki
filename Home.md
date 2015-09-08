@@ -3,6 +3,7 @@
 snapblox is a minecraft server running the latest snapshots from mojang
 
 ## game/server style
+- vanilla
 - survival
 - PvP
 - max difficulty
