@@ -18,4 +18,5 @@ rules:
 - no raiding
 - no drama
 - no abuse
+
 any rulebreaking may result in a ban at the sole discretion of the owner/ops.
