@@ -35,3 +35,4 @@ any rulebreaking may result in a ban at the sole discretion of the owner/ops.
 
 ## contact info:
 - PM me on reddit - https://www.reddit.com/user/zx48 (note: NOT zx48k!)
+- may set up a subreddit at some point
